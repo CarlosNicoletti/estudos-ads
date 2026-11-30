@@ -14,11 +14,13 @@ Cada pasta tem um `README.md` com o resumo do que aprendi.
 
 ## 📈 Progresso
 
-- [x] Criar o repositório de estudos
-- [ ] Git e GitHub: commit, push, branch
-- [ ] Lógica de programação
-- [ ] Python: variáveis, condicionais, laços, funções
-- [ ] SQL: SELECT, WHERE, JOIN
+- [x] Git e GitHub: commit, push, pull, clone, tag e .gitignore
+- [ ] Git: trabalhar com branches
+- [x] Lógica de programação
+- [x] Python: variáveis, condicionais, laços, funções
+- [x] SQL básico: CREATE, INSERT, SELECT, UPDATE, DELETE e WHERE
+- [ ] SQL: JOIN entre tabelas
+- [x] Primeiro projeto completo em Python: [Controle de Gastos](https://github.com/CarlosNicoletti/Controle-de-gastos)
 - [ ] Primeiro projeto de automação
 
 ## 🎯 Objetivo
