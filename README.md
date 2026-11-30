@@ -15,7 +15,7 @@ Cada pasta tem um `README.md` com o resumo do que aprendi.
 ## 📈 Progresso
 
 - [x] Git e GitHub: commit, push, pull, clone, tag e .gitignore
-- [ ] Git: trabalhar com branches
+- [x] Git: trabalhar com branches e merge
 - [x] Lógica de programação
 - [x] Python: variáveis, condicionais, laços, funções
 - [x] SQL básico: CREATE, INSERT, SELECT, UPDATE, DELETE e WHERE
